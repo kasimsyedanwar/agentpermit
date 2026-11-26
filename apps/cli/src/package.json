@@ -1,0 +1,10 @@
+{
+  "name": "@agentpermit/cli",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Command-line interface for AgentPermit authentication, authorization and AI-agent integrations.",
+  "type": "module",
+  "dependencies": {
+    "@agentpermit/shared": "workspace:*"
+  }
+}

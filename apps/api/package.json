@@ -1,0 +1,11 @@
+{
+  "name": "@agentpermit/api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Central authorization, policy management and governance API for AgentPermit.",
+  "type": "module",
+  "dependencies": {
+    "@agentpermit/shared": "workspace:*",
+    "@agentpermit/policy-engine": "workspace:*"
+  }
+}

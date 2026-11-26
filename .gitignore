@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Test coverage
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+.cache/
+
+# AWS CDK generated output
+cdk.out/
+
+# Local AI-agent configuration
+.codex/
+.claude/settings.local.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE local files
+.idea/
+.vscode/

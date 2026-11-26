@@ -1,0 +1,10 @@
+{
+  "name": "@agentpermit/policy-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deterministic policy evaluation and authorization engine for AgentPermit.",
+  "type": "module",
+  "dependencies": {
+    "@agentpermit/shared": "workspace:*"
+  }
+}
