@@ -5,7 +5,7 @@ import { isValidGlobPattern, matchesGlob } from "./glob.js";
 const MAX_OPERAND_LENGTH = 4096;
 const MAX_LIST_SIZE = 50;
 
-function isValidOperand(value: unknown): value is string {
+export function isValidOperand(value: unknown): value is string {
   return (
     typeof value === "string" &&
     value.length <= MAX_OPERAND_LENGTH &&
