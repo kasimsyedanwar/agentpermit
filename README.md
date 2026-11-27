@@ -51,11 +51,11 @@ authorization and governance layer.
 
 AgentPermit evaluates action requests using three policy effects:
 
-| Decision | Description |
-| --- | --- |
-| ALLOW | The requested action satisfies the applicable policies. |
-| REQUIRE_APPROVAL | Human approval is required before execution. |
-| DENY | The requested action is prohibited. |
+| Decision         | Description                                             |
+| ---------------- | ------------------------------------------------------- |
+| ALLOW            | The requested action satisfies the applicable policies. |
+| REQUIRE_APPROVAL | Human approval is required before execution.            |
+| DENY             | The requested action is prohibited.                     |
 
 Policy evaluation is deterministic and does not depend on
 an AI model to make security decisions.
@@ -71,22 +71,22 @@ PostgreSQL persistence, and agent-specific adapters.
 
 ## Technology Stack
 
-| Category | Technology |
-| --- | --- |
-| Languages | TypeScript, JavaScript |
-| Runtime | Node.js |
-| Backend | Express.js |
-| Database | PostgreSQL |
-| ORM | Prisma |
-| Validation | Zod |
-| Logging | Pino |
-| Frontend | React |
-| Testing | Vitest, Supertest, k6 |
-| Containerization | Docker |
-| Cloud Architecture | AWS |
-| Infrastructure as Code | AWS CDK |
-| CI/CD | GitHub Actions |
-| Package Manager | pnpm |
+| Category               | Technology             |
+| ---------------------- | ---------------------- |
+| Languages              | TypeScript, JavaScript |
+| Runtime                | Node.js                |
+| Backend                | Express.js             |
+| Database               | PostgreSQL             |
+| ORM                    | Prisma                 |
+| Validation             | Zod                    |
+| Logging                | Pino                   |
+| Frontend               | React                  |
+| Testing                | Vitest, Supertest, k6  |
+| Containerization       | Docker                 |
+| Cloud Architecture     | AWS                    |
+| Infrastructure as Code | AWS CDK                |
+| CI/CD                  | GitHub Actions         |
+| Package Manager        | pnpm                   |
 
 ## AI-Agent Integrations
 
